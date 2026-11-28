@@ -7,8 +7,8 @@ output: html_document
   <img src="images/KTH.jpg" style="width: 20rem;margin-right: 2rem; margin-left: 2rem; margin-top: 0.9rem; margin-bottom: 0.9rem">
   <div style="padding-top: 2rem;">
   <p>I'm a postdoc at Department of Mathematics, KTH Royal Institute of Technology, supervised by [Johan Karlsson](https://people.kth.se/~johan79/) and [Sandra Di Rocco](https://www.kth.se/profile/dirocco), funded by [Digital Futures Postdoctoral Fellowship](https://www.digitalfutures.kth.se/profile/yueqi-cao/). <br><br>
-      I did my PhD in Mathematics at Imperial College London, supervised by [Anthea Monod](https://sites.google.com/view/antheamonod/home), funded by [President's Scholarship](https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/). I'm affiliated with the [Erlangen AI Hub](https://erlangenhub.ox.ac.uk/). <br><br>
-      My research interests span across applied differential and algebraic geometry, topological data analysis, statistical methodology, and various real-world applications.<br><br>
+      I did my PhD in Mathematics at Imperial College London, supervised by [Anthea Monod](https://sites.google.com/view/antheamonod/home), funded by [President's Scholarship](https://www.imperial.ac.uk/study/fees-and-funding/postgraduate-doctoral/grants-scholarships/presidents-phd/). I was affiliated with the [Erlangen AI Hub](https://erlangenhub.ox.ac.uk/). <br><br>
+      My research interests span across applied differential and algebraic geometry, topological data analysis, computational optimal transport, statistical methodology, and various real-world applications.<br><br>
       </p>
 </div>
 </div>
@@ -16,7 +16,7 @@ output: html_document
 
 **Contact**: yueqic[at]kth[dot]se
 
-**Office**: Lindstedtsvägen 25, Room 3611.
+**Office**: Lindstedtsvägen 25, Room 3506.
 
 
 

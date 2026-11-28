@@ -26,7 +26,8 @@ output: html_document
 
 - Digital Futures Seminar Spring 2026. [[Website](https://www.digitalfutures.kth.se/events/)]
 - The 3rd Digital Futures Young Scientist Conference, Digital Futures, March 12, 2026.  [[Website](https://sites.google.com/view/df-ysc-2026/)]
-- 2025 International Workshop on
-Applied Geometry and Related Topics, Keio University, July 14--18, 2025.  [[Website](https://workshopagrt.github.io/conference/)]
 - 2026 International Workshop on
 Applied Geometry and Related Topics, China West Normal University, July 22--25, 2026.  [[Website](https://workshopagrt.github.io/conference/2026/)]
+- 2025 International Workshop on
+Applied Geometry and Related Topics, Keio University, July 14--18, 2025.  [[Website](https://workshopagrt.github.io/conference/)]
+
