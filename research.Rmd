@@ -26,7 +26,7 @@ output: html_document
 
 ### Recent Conferences
 
-- **Y. Cao**, J. Qing. <u>[Topology-Informed Active Learning for Sequential Materials Screening](https://openreview.net/forum?id=by7vVrBNmh)</u>. *NeurIPS 2026 Workshop: AI for Accelerated Materials Design (AI4Mat)*.
+- **Y. Cao**, J. Qing. <u>[Topology-Informed Active Learning for Sequential Materials Screening](https://openreview.net/forum?id=by7vVrBNmh)</u>. *NeurIPS 2026 Workshop: AI for Accelerated Materials Design (AI4Mat)*. [[Poster](papers-and-ppts/AI4Mat-2026-Poster.pdf)]
 - A. Micheli, **Y. Cao**, A. Monod, S. Bhatt. <u>[Generative Modeling on Metric Graphs via Neural Optimal Transport](https://arxiv.org/abs/2606.16273)</u>. *NeurIPS 2026 Workshop on Geometric Distributional Deep Learning (GDDL)*.
 - Computing the Tropical Abel-Jacobi Transform of Metric Graphs, *Applied CATS Seminar*, Stockholm, 2025. [[Invited Talk](https://www.math-stockholm.se/en/kalender/yueqi-cao-computing-the-tropical-abel-jacobi-transform-of-metric-graphs-1.1423412?date=2025-09-09&orgdate=2025-09-09&length=1&orglength=1)]
 - Computing the Tropical Abel-Jacobi Transform of Metric Graphs, *Minisymposium on Computational Tropical Geometry: Theory and Implementation, SIAM Conference on Applied Algebraic Geometry*, Wisconsin, 2025. [[Invited Talk](https://meetings.siam.org/sess/dsp_talk.cfm?p=146656)]
